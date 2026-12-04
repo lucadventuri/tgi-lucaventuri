@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Jupyter
+*.egg-info/
+
+# LaTeX build artifacts
+writing/*.aux
+writing/*.log
+writing/*.out
+writing/*.toc
+writing/*.bbl
+writing/*.blg
+writing/*.synctex.gz
+writing/*.fls
+writing/*.fdb_latexmk
+writing/*.pdf
+
+# Data (keep the folders, ignore raw contents)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Registro local de sessões do Claude Code (não versionar)
+claude_sessions/
+.claude/
+
+# Pasta de dados brutos (muito grande para o GitHub; ver README)
+Dados/
+
+# Código/: por ora só versiona os 3 scripts de LCZ compartilhados com o orientador
+# (outros notebooks/scripts de trabalho ficam só locais, ver README)
+Código/*
+!Código/gee_tipologia_original.ipynb
+!Código/lcz_sp_v1_quarteiroes.ipynb
+!Código/lcz_sp_v2_pixel.ipynb
+
+# Figuras ligadas aos notebooks acima que não estão no repositório
+figures/favelas/
+
+# Material de terceiros / anotações pessoais (não versionar)
+Artigos/
+*.pdf
+Reuniões Orientação/
+
+# Documentos Word (o texto de trabalho fica no Google Docs, ver README)
+*.docx
