@@ -37,12 +37,13 @@ claude_sessions/
 # Pasta de dados brutos (muito grande para o GitHub; ver README)
 Dados/
 
-# Código/: por ora só versiona os 3 scripts de LCZ compartilhados com o orientador
+# Código/: por ora só versiona os scripts de LCZ compartilhados com o orientador
 # (outros notebooks/scripts de trabalho ficam só locais, ver README)
 Código/*
 !Código/gee_tipologia_original.ipynb
 !Código/lcz_sp_v1_quarteiroes.ipynb
 !Código/lcz_sp_v2_pixel.ipynb
+!Código/cruzamento_plano_diretor.ipynb
 
 # Figuras ligadas aos notebooks acima que não estão no repositório
 figures/favelas/
