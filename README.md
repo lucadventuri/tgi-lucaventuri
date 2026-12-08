@@ -1,6 +1,6 @@
 # TGI
 
-Repositório de acompanhamento do Trabalho de Graduação Interdisciplinar (TGI).
+Repositório de acompanhamento do Trabalho de Graduação Individual (TGI).
 
 ## Status atual
 
